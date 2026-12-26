@@ -58,7 +58,7 @@ The main workspace allows users to enter text, select page styles, upload custom
 ### 2. Paper Upload and Page Style Selection
 Users can choose between Custom Paper and Pure White page styles and upload their preferred paper background.
 
-![Paper Upload and Page Style](screenshots/paper-upload.png)
+![Paper Upload and Page Style](screenshots/paper uplod and style.jpeg)
 
 ### 3. Generated Handwriting Preview
 The application displays the generated handwriting in a live preview before users download the final PDF document.
